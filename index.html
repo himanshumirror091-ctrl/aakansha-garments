@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aakansha Garment's | A-to-Z Clothing Store — Main Market, Geedam, Dantewada</title>
+  <meta name="description" content="Aakansha Garment's by Abhishek Aakansha — Complete A-to-Z Clothing Store in Main Market, Geedam, Dantewada, Chhattisgarh. Sarees, Kurtis, Anarkali, Men's, Kids, Winter & Uniforms." />
+  <link rel="icon" type="image/jpeg" href="assets/images/ag-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- REQ 2: Instant Global Loader with Incremental Progress -->
+  <div class="global-loader" id="global-loader" role="status" aria-live="polite">
+    <div class="loader-mirror-box">
+      <div class="loader-spinner"></div>
+      <div style="font-family:var(--font-display);font-size:1.1rem;color:#fff;">Aakansha Garment's</div>
+      <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
+      <div class="loader-status-text" id="loader-status-text">Processing...</div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-mark" onclick="navigateToView('store', this)">
+        <img src="assets/images/ag-logo.jpg" alt="Aakansha Garment's AG Logo" class="brand-logo" />
+        <div>
+          <div class="brand-title">Aakansha <span>Garment's</span></div>
+          <div class="brand-sub">GEEDAM • DANTEWADA • A–Z CLOTHING</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
+        <li><a href="#catalog" data-en="A–Z Collection" data-hi="A–Z कलेक्शन">A–Z Collection</a></li>
+        <li><a href="#reports" data-en="Order Reports" data-hi="ऑर्डर रिपोर्ट">Order Reports</a></li>
+        <li><a href="#contact" data-en="Order / Contact" data-hi="ऑर्डर / संपर्क">Order / Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-toggle">
+          <button type="button" class="lang-pill active" data-lang="en">EN</button>
+          <button type="button" class="lang-pill" data-lang="hi">हिंदी</button>
+        </div>
+        <button type="button" class="btn btn-gold btn-sm desktop-only" onclick="navigateToView('cntrl', this)" data-action-key="OPEN_CNTRL">
+          CNTRL
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- REQ 8: Offline State Banner -->
+  <div class="offline-banner" id="offline-banner">
+    ⚠️ You are currently offline — showing cached Aakansha Garment's catalog &amp; reports.
+  </div>
+
+  <!-- ======================================================================
+       USER STOREFRONT VIEW
+       ====================================================================== -->
+  <main id="storefront-view">
+    <section class="section" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-en="✨ GEEDAM'S COMPLETE A–Z FAMILY CLOTHING STORE" data-hi="✨ गीदम का संपूर्ण A–Z फैमिली क्लॉथिंग स्टोर">✨ GEEDAM'S COMPLETE A–Z FAMILY CLOTHING STORE</span>
+          <h1 class="hero-title" data-en="Aakansha <span>Garment's</span>" data-hi="न्यू आकांक्षा <span>गारमेंट्स</span>">Aakansha <span>Garment's</span></h1>
+          <p class="hero-desc"
+             data-en="Led by <strong>Abhishek Aakansha</strong> at Main Market, Geedam, Dantewada — discover Sarees, Designer Kurtis, Anarkali Suits, Men's Shirts &amp; Jeans, Kids Wear, School Uniforms, Winter Wear &amp; Fabrics."
+             data-hi="<strong>अभिषेक आकांक्षा</strong> द्वारा संचालित, मेन मार्केट, गीदम, दंतेवाड़ा — साड़ी, डिज़ाइनर कुर्ती, अनारकली सूट, मेन्स शर्ट-जींस, किड्स वियर, स्कूल यूनिफॉर्म और विंटर वियर की पूरी रेंज।">
+            Led by <strong>Abhishek Aakansha</strong> at Main Market, Geedam, Dantewada — discover Sarees, Designer Kurtis, Anarkali Suits, Men's Shirts &amp; Jeans, Kids Wear, School Uniforms, Winter Wear &amp; Fabrics.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary" data-en="🛍️ Browse A–Z Clothes" data-hi="🛍️ सभी कपड़े देखें">🛍️ Browse A–Z Clothes</a>
+            <a href="https://wa.me/916261778522?text=Hello%20Aakansha%20Garment%27s%2C%20I%20want%20to%20inquire%20about%20clothes." target="_blank" rel="noopener" class="btn btn-emerald">WhatsApp: 6261778522</a>
+            <button type="button" class="btn btn-glass" onclick="navigateToView('cntrl', this)" data-action-key="OPEN_CNTRL">🔐 AakanshaGarmentsCNTRL</button>
+          </div>
+          <div class="hero-stats-mini">
+            <div class="mirror-card hero-stat-box"><strong>A–Z</strong><span data-en="All Garments" data-hi="सभी कपड़े">All Garments</span></div>
+            <div class="mirror-card hero-stat-box"><strong>6261778522</strong><span data-en="Direct Order" data-hi="सीधा ऑर्डर">Direct Order</span></div>
+            <div class="mirror-card hero-stat-box"><strong>Geedam</strong><span data-en="Main Market" data-hi="मेन मार्केट">Main Market</span></div>
+          </div>
+        </div>
+
+        <div class="mirror-reflection-wrap">
+          <div class="hero-collage">
+            <div class="mirror-card collage-main">
+              <img src="assets/images/teal-anarkali.jpg" alt="Teal Embroidered Anarkali Suit at Aakansha Garments" />
+              <div class="collage-caption">Designer Anarkali &amp; Festive Suits</div>
+            </div>
+            <div class="mirror-card collage-sub">
+              <img src="assets/images/saree-showcase.jpg" alt="Silk Saree Collection at Aakansha Garments" />
+              <div class="collage-caption">Silk &amp; Bridal Sarees</div>
+            </div>
+            <div class="mirror-card collage-sub">
+              <img src="assets/images/shop-front.jpg" alt="New Aakansha Garments Main Market Geedam" />
+              <div class="collage-caption">Main Market, Geedam</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A-to-Z Garments Catalog (50 per page + Auto-load at row 30) -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-en="MIRROR SHOWCASE • 50 ITEMS/PAGE" data-hi="मिरर शोकेस • 50 आइटम/पेज">MIRROR SHOWCASE • 50 ITEMS/PAGE</span>
+          <h2 class="section-title" data-en="Complete A–Z Clothing Collection" data-hi="संपूर्ण A–Z कपड़ों का कलेक्शन">Complete A–Z Clothing Collection</h2>
+          <p class="section-desc" data-en="Scroll down to row 30 to automatically load the next 50 garments. Selected Bag items: " data-hi="रो 30 तक स्क्रॉल करने पर अगले 50 कपड़े अपने आप लोड होंगे।">
+            Scroll down to row 30 to automatically load the next 50 garments. Bag: <strong id="cart-count" style="color:var(--gold-bright);">0</strong>
+          </p>
+        </div>
+
+        <div class="mirror-card filter-toolbar" style="flex-direction:column;align-items:stretch;gap:12px;">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+            <div class="category-pills" id="category-pills"></div>
+            <div class="search-input-wrap">
+              <input type="search" id="catalog-search" class="form-control"
+                     data-en-ph="Search saree, kurti, jeans, uniform..." data-hi-ph="साड़ी, कुर्ती, जींस, यूनिफॉर्म खोजें..."
+                     placeholder="Search saree, kurti, jeans, uniform..." />
+            </div>
+          </div>
+          <div style="border-top:1px solid var(--border);padding-top:10px;">
+            <div style="font-size:0.74rem;font-family:var(--font-mono);color:var(--gold-bright);margin-bottom:8px;" data-en="WHEN &amp; HOW NEEDED (KAB / KAISE CHAHIYE):" data-hi="कब और कैसे चाहिए (अवसर चुनें):">WHEN &amp; HOW NEEDED (KAB / KAISE CHAHIYE):</div>
+            <div class="category-pills" id="occasion-pills"></div>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+
+        <div class="mirror-card pagination-bar">
+          <span id="catalog-page-info" style="font-family:var(--font-mono);font-size:0.8rem;color:var(--gold-bright);"></span>
+          <button type="button" class="btn btn-gold btn-sm" id="load-more-catalog" data-action-key="LOAD_MORE_CAT">Load Next 50</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- User-Side Order & Billing Reports (50/page + Auto-load at row 30 + Mobile Cards) -->
+    <section class="section" id="reports">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-en="LIVE CUSTOMER REPORT • 50 ROWS/PAGE" data-hi="कस्टमर रिपोर्ट • 50 रो/पेज">LIVE CUSTOMER REPORT • 50 ROWS/PAGE</span>
+          <h2 class="section-title" data-en="Recent Store Orders &amp; Billing Report" data-hi="ताज़ा ऑर्डर व बिलिंग रिपोर्ट">Recent Store Orders &amp; Billing Report</h2>
+          <p class="section-desc" id="user-report-info"></p>
+        </div>
+        <div class="mirror-card" style="padding:16px;">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Row</th><th>Bill No</th><th>Item</th><th>Category</th><th>Qty</th><th>Amount</th><th>Status</th></tr></thead>
+              <tbody id="user-report-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order & Contact Form (Inline Validation + AES-256-GCM Encrypted Payload) -->
+    <section class="section" id="contact">
+      <div class="container hero-grid">
+        <div class="mirror-card" style="padding:26px;">
+          <span class="eyebrow">STORE DETAILS</span>
+          <h2 style="font-family:var(--font-display);color:#fff;margin-bottom:12px;">Aakansha Garment's</h2>
+          <p style="margin-bottom:10px;">👤 <strong>Owner:</strong> Abhishek Aakansha</p>
+          <p style="margin-bottom:10px;">📞 <strong>Contact:</strong> <a href="tel:6261778522" style="color:var(--gold-bright);">6261778522</a></p>
+          <p style="margin-bottom:16px;">📍 <strong>Address:</strong> Main Market, Geedam, Dantewada, Chhattisgarh, India</p>
+          <div style="font-family:var(--font-mono);font-size:0.72rem;color:var(--gold-bright);margin-bottom:6px;">AES-256-GCM ENCRYPTED PAYLOAD PREVIEW:</div>
+          <pre id="encrypted-preview" style="padding:12px;border-radius:10px;background:#07060a;border:1px solid var(--border);font-size:0.72rem;overflow:auto;max-height:160px;color:#6ee7b7;">Submit an order to inspect live AES-256-GCM + HMAC-SHA256 envelope.</pre>
+        </div>
+
+        <form class="mirror-card" id="order-form" style="padding:26px;display:grid;gap:14px;">
+          <h3 style="font-family:var(--font-display);color:#fff;">Quick WhatsApp Order / Inquiry</h3>
+          <div>
+            <label for="ord-name" style="font-size:0.82rem;display:block;margin-bottom:5px;">Your Name *</label>
+            <input type="text" id="ord-name" class="form-control" placeholder="Enter your name" />
+            <div class="field-error" id="err-ord-name">Please enter your full name.</div>
+          </div>
+          <div>
+            <label for="ord-phone" style="font-size:0.82rem;display:block;margin-bottom:5px;">Mobile Number *</label>
+            <input type="tel" id="ord-phone" class="form-control" placeholder="10-digit WhatsApp number" />
+            <div class="field-error" id="err-ord-phone">Enter a valid 10-digit mobile number.</div>
+          </div>
+          <div>
+            <label for="ord-category" style="font-size:0.82rem;display:block;margin-bottom:5px;">Clothing Category</label>
+            <select id="ord-category" class="form-control">
+              <option>Sarees &amp; Bridal</option>
+              <option>Kurtis &amp; Anarkali Suits</option>
+              <option>Men's Shirts, Jeans &amp; Ethnic</option>
+              <option>Kids Wear &amp; School Uniforms</option>
+              <option>Winter Wear &amp; Hosiery</option>
+              <option>Dupatta &amp; Suiting Fabrics</option>
+            </select>
+          </div>
+          <div>
+            <label for="ord-notes" style="font-size:0.82rem;display:block;margin-bottom:5px;">Size / Color / Notes</label>
+            <textarea id="ord-notes" class="form-control" rows="2" placeholder="Mention size, color, or quantity..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" data-action-key="SUBMIT_ORDER">🔐 Encrypt &amp; Send on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       CUSTOM ADMIN VIEW: /AakanshaGarmentsCNTRL (NO /admin ROUTE)
+       ====================================================================== -->
+  <section id="cntrl-view" style="display:none;">
+    <div class="container">
+      <!-- Google Auth + Admin/Staff Login Gate -->
+      <div id="cntrl-auth-gate" class="mirror-card" style="max-width:480px;margin:48px auto;padding:28px;">
+        <span class="eyebrow">CUSTOM ROUTE: /AakanshaGarmentsCNTRL</span>
+        <h2 style="font-family:var(--font-display);color:#fff;margin-bottom:6px;">Admin &amp; Staff Control Login</h2>
+        <p id="auth-client-display" style="font-size:0.78rem;font-family:var(--font-mono);color:var(--gold-bright);margin-bottom:18px;"></p>
+
+        <div style="display:grid;gap:12px;">
+          <div>
+            <label style="font-size:0.8rem;display:block;margin-bottom:5px;">Google Account Email (Admin / Staff)</label>
+            <input type="email" id="login-google-email" class="form-control" value="abhishek.aakansha@gmail.com" />
+          </div>
+          <button type="button" class="btn btn-gold" id="google-login-btn" data-action-key="GOOGLE_LOGIN">G Sign in with Google</button>
+          <div style="text-align:center;font-size:0.76rem;color:var(--text-3);">— OR OWNER PIN —</div>
+          <input type="password" id="login-pin" class="form-control" placeholder="Admin PIN (Default: Abhishek@6261)" />
+          <button type="button" class="btn btn-primary" id="pin-login-btn" data-action-key="PIN_LOGIN">Unlock CNTRL</button>
+          <button type="button" class="btn btn-glass btn-sm" onclick="navigateToView('store', this)">← Back to Storefront</button>
+        </div>
+      </div>
+
+      <!-- Authenticated CNTRL Workspace -->
+      <div id="cntrl-workspace" class="cntrl-shell" style="display:none;">
+        <aside class="mirror-card cntrl-sidebar">
+          <div style="margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+            <div style="font-family:var(--font-display);color:#fff;font-size:1.05rem;">AakanshaGarmentsCNTRL</div>
+            <div id="cntrl-user-badge" style="font-size:0.74rem;font-family:var(--font-mono);color:var(--gold-bright);"></div>
+          </div>
+          <button type="button" class="cntrl-nav-btn active" data-cntrl-tab="overview">📊 Dashboard &amp; Cache</button>
+          <button type="button" class="cntrl-nav-btn" data-cntrl-tab="add-product">➕ Add Product &amp; Category</button>
+          <button type="button" class="cntrl-nav-btn" data-cntrl-tab="orders">🧾 Orders Report (50/pg)</button>
+          <button type="button" class="cntrl-nav-btn" data-cntrl-tab="inventory">👗 Inventory Report (50/pg)</button>
+          <button type="button" class="cntrl-nav-btn" data-cntrl-tab="ai-monitor">🤖 AI Behavior Monitor</button>
+          <button type="button" class="cntrl-nav-btn" data-cntrl-tab="settings">🔐 Google Auth Settings</button>
+          <button type="button" class="btn btn-glass btn-sm" id="cntrl-logout-btn" style="width:100%;margin-top:12px;">Logout</button>
+        </aside>
+
+        <div>
+          <div id="ai-alerts-banner" class="ai-alert-banner" style="display:none;"></div>
+          <div id="cntrl-tab-host"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admin Re-Auth Modal to Resume AI-Frozen Functions -->
+  <div class="modal-backdrop" id="unblock-modal" role="dialog" aria-modal="true">
+    <div class="mirror-card modal-box">
+      <button type="button" class="modal-close" onclick="document.getElementById('unblock-modal').classList.remove('open')">&times;</button>
+      <span class="eyebrow">AI SECURITY VERIFICATION</span>
+      <h3 style="font-family:var(--font-display);color:#fff;margin-bottom:8px;">Authenticate to Resume Function</h3>
+      <p style="font-size:0.86rem;color:var(--text-3);margin-bottom:14px;">
+        Target Frozen Function: <strong id="unblock-target-label" style="color:var(--gold-bright);"></strong>
+      </p>
+      <input type="password" id="unblock-pin-input" class="form-control" placeholder="Enter Admin PIN (Abhishek@6261)" style="margin-bottom:14px;" />
+      <button type="button" class="btn btn-emerald" id="confirm-unblock-btn" data-action-key="UNBLOCK_FN">Verify &amp; Start Function</button>
+    </div>
+  </div>
+
+  <footer style="padding:26px 0;border-top:1px solid var(--border);text-align:center;font-size:0.82rem;color:var(--text-3);">
+    © 2026 <strong>Aakansha Garment's</strong> — Abhishek Aakansha • 6261778522 • Main Market, Geedam, Dantewada, Chhattisgarh
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/security-cache.js"></script>
+  <script src="assets/js/catalog-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

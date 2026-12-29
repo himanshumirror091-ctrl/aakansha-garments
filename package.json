@@ -1,0 +1,14 @@
+{
+  "name": "aakansha-garments-platform",
+  "version": "1.0.0",
+  "description": "Aakansha Garment's — A-to-Z Clothing Store & AakanshaGarmentsCNTRL Admin Dashboard with Mirror UI, AES-256-GCM Encryption, Redis/LRU Caching, 50-row Infinite Pagination & AI Behavior Monitor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "redis": "^4.7.0"
+  }
+}
