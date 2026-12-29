@@ -1,8 +1,10 @@
 {
-  "version": 2,
+  "buildCommand": "",
+  "outputDirectory": ".",
   "rewrites": [
+    { "source": "/AakanshaGarmentsCNTRL/assets/:path*", "destination": "/assets/:path*" },
     { "source": "/AakanshaGarmentsCNTRL", "destination": "/index.html" },
-    { "source": "/AakanshaGarmentsCNTRL/(.*)", "destination": "/index.html" }
+    { "source": "/AakanshaGarmentsCNTRL/:path*", "destination": "/index.html" }
   ],
   "headers": [
     {
